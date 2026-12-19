@@ -1,0 +1,33 @@
+name: Update lists
+# Copies each list from isitremote.com once a day, after the site's morning crawl. No secrets needed.
+on:
+  schedule:
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the lists
+        run: |
+          set -euo pipefail
+          for f in README internships-remote internships-usa internships-india internships-uk internships-canada internships-germany new-grad new-grad-remote new-grad-usa new-grad-india; do
+            name=$(echo "$f" | tr 'A-Z' 'a-z')
+            curl -fsS -m 120 --retry 3 --retry-delay 20 -A "isitremote-lists" "https://isitremote.com/api/lists/$name" -o "$f.new"
+            # Keep yesterday's file if the answer is not a list.
+            if grep -q '^\*\*Updated ' "$f.new"; then mv "$f.new" "$f.md"; else rm -f "$f.new"; echo "::warning::$f was not a list"; fi
+          done
+      - name: Commit
+        run: |
+          git config user.name "IsItRemote"
+          git config user.email "hello@isitremote.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Update lists $(date -u +%F)"
+          git push
