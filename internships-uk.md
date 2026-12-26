@@ -2,11 +2,12 @@
 
 The newest internships you can take from the UK, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 25 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
+**Updated 26 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
 | [NBCUniversal](https://isitremote.com/company/nbcuniversal?utm_source=github&utm_medium=list) | Creative Intern | London, , United Kingdom (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51081195-creative-intern-at-nbcuniversal?utm_source=github&utm_medium=list) |
+| [SLR Consulting](https://isitremote.com/company/slr-consulting?utm_source=github&utm_medium=list) | Apprentice Transport Planner | London UK | 24 Dec | [Open](https://isitremote.com/job/51099285-apprentice-transport-planner-at-slr-consulting?utm_source=github&utm_medium=list) |
 | [DNA Payments](https://isitremote.com/company/dna-payments?utm_source=github&utm_medium=list) | Trainee Sales Representative - Southampton | Remote: United Kingdom | 23 Dec | [Open](https://isitremote.com/job/51071309-trainee-sales-representative-southampton-at-dna-payments?utm_source=github&utm_medium=list) |
 | [DNA Payments](https://isitremote.com/company/dna-payments?utm_source=github&utm_medium=list) | Trainee Sales Representative - Reading | Remote: United Kingdom | 23 Dec | [Open](https://isitremote.com/job/51071310-trainee-sales-representative-reading-at-dna-payments?utm_source=github&utm_medium=list) |
 | [DNA Payments](https://isitremote.com/company/dna-payments?utm_source=github&utm_medium=list) | Trainee Sales Representative - Nottingham | Remote: United Kingdom | 23 Dec | [Open](https://isitremote.com/job/51071311-trainee-sales-representative-nottingham-at-dna-payments?utm_source=github&utm_medium=list) |
@@ -138,6 +139,8 @@ The newest internships you can take from the UK, read from company career pages 
 | [Vanguard](https://isitremote.com/company/vanguard?utm_source=github&utm_medium=list) | Investment Management Internship | London, United Kingdom | 8 Dec | [Open](https://isitremote.com/job/50831846-investment-management-internship-at-vanguard?utm_source=github&utm_medium=list) |
 | [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Marsh Risk Summer Internship Programme 2027 | London - Tower Place East | 8 Dec | [Open](https://isitremote.com/job/51001271-marsh-risk-summer-internship-programme-2027-at-marsh?utm_source=github&utm_medium=list) |
 | [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Trainee Client Advisor | Bristol - Counterslip | 8 Dec | [Open](https://isitremote.com/job/51001275-trainee-client-advisor-at-marsh?utm_source=github&utm_medium=list) |
+| [Entrust](https://isitremote.com/company/entrust?utm_source=github&utm_medium=list) | Applied Science Intern - London, UK | United Kingdom - London (Onfido) | 8 Dec | [Open](https://isitremote.com/job/51100610-applied-science-intern-london-uk-at-entrust?utm_source=github&utm_medium=list) |
+| [Entrust](https://isitremote.com/company/entrust?utm_source=github&utm_medium=list) | Applied Science Intern - London, UK | United Kingdom - London (Onfido) | 8 Dec | [Open](https://isitremote.com/job/51100611-applied-science-intern-london-uk-at-entrust?utm_source=github&utm_medium=list) |
 | [Woven By Toyota](https://isitremote.com/company/woven-by-toyota?utm_source=github&utm_medium=list) | Software Engineer, Data Search (Internship) | London (hybrid) | 7 Dec | [Open](https://isitremote.com/job/50197029-software-engineer-data-search-internship-at-woven-by-toyota?utm_source=github&utm_medium=list) |
 | [SharkNinja](https://isitremote.com/company/sharkninja?utm_source=github&utm_medium=list) | Social Sharks: Content Creator (In-Front of Camera + AI) | London, United Kingdom | 7 Dec | [Open](https://isitremote.com/job/50314687-social-sharks-content-creator-in-front-of-camera-ai-at-sharkninja?utm_source=github&utm_medium=list) |
 | [TruckForce](https://isitremote.com/company/truckforce?utm_source=github&utm_medium=list) | Trainee Commercial Tyre Fitter | Leeds, United Kingdom | 7 Dec | [Open](https://isitremote.com/job/50494669-trainee-commercial-tyre-fitter-at-truckforce?utm_source=github&utm_medium=list) |
@@ -303,9 +306,6 @@ The newest internships you can take from the UK, read from company career pages 
 | [Procter & Gamble](https://isitremote.com/company/procter-gamble?utm_source=github&utm_medium=list) | Commercial Internship Week 2027 (North) Event | Harrogate | 23 Nov | [Open](https://isitremote.com/job/50990129-commercial-internship-week-2027-north-event-at-procter-and-gamble?utm_source=github&utm_medium=list) |
 | [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Trainee Sales Advisor | Leeds - Whitehall | 23 Nov | [Open](https://isitremote.com/job/51000693-trainee-sales-advisor-at-marsh?utm_source=github&utm_medium=list) |
 | [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Trainee Multinational Insurance Coordinator | Norwich - Willow | 23 Nov | [Open](https://isitremote.com/job/51000722-trainee-multinational-insurance-coordinator-at-marsh?utm_source=github&utm_medium=list) |
-| [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Trainee Client Advisor | Glasgow - George | 23 Nov | [Open](https://isitremote.com/job/51000734-trainee-client-advisor-at-marsh?utm_source=github&utm_medium=list) |
-| [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | NERA Summer Internship 2027 - London | London - St. Botolph | 23 Nov | [Open](https://isitremote.com/job/51001872-nera-summer-internship-2027-london-at-marsh?utm_source=github&utm_medium=list) |
-| [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Oliver Wyman - Data & Analytics Apprenticeship 2027 - Newcastle | Newcastle - Bank | 23 Nov | [Open](https://isitremote.com/job/51001903-oliver-wyman-data-and-analytics-apprenticeship-2027-newcastle-at-marsh?utm_source=github&utm_medium=list) |
 
 ---
 

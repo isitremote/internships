@@ -2,7 +2,7 @@
 
 The newest internships you can take from Canada, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 25 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
+**Updated 26 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
@@ -253,6 +253,7 @@ The newest internships you can take from Canada, read from company career pages 
 | [Allstate Insurance Company](https://isitremote.com/company/allstate-insurance-company?utm_source=github&utm_medium=list) | Allstate Sales Agent Trainee | Canadian Head Office | 7 Dec | [Open](https://isitremote.com/job/51011402-allstate-sales-agent-trainee-at-allstate-insurance-company?utm_source=github&utm_medium=list) |
 | [Proofpoint](https://isitremote.com/company/proofpoint?utm_source=github&utm_medium=list) | Software Engineer Intern | Draper UT | 7 Dec | [Open](https://isitremote.com/job/51048898-software-engineer-intern-at-proofpoint?utm_source=github&utm_medium=list) |
 | [Cboe](https://isitremote.com/company/cboe?utm_source=github&utm_medium=list) | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Toronto, Canada | 7 Dec | [Open](https://isitremote.com/job/51057749-data-analyst-intern-equities-execution-consulting-winter-2027-co-op-in?utm_source=github&utm_medium=list) |
+| [Workday](https://isitremote.com/company/workday?utm_source=github&utm_medium=list) | Software Development Engineer Intern (Canada) | Canada, BC, Vancouver | 7 Dec | [Open](https://isitremote.com/job/51098147-software-development-engineer-intern-canada-at-workday?utm_source=github&utm_medium=list) |
 | [Hitachi](https://isitremote.com/company/hitachi?utm_source=github&utm_medium=list) | Electro-Mechanical Engineering Intern (Winter or Summer 2027, 16months) | Toronto, Ontario, Canada | 5 Dec | [Open](https://isitremote.com/job/50808998-electro-mechanical-engineering-intern-winter-or-summer-2027-16months-a?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Manager, Customer Experience Trainee - Le Plateau, Hull | Gatineau, Québec | 5 Dec | [Open](https://isitremote.com/job/50901545-manager-customer-experience-trainee-le-plateau-hull-at-td-bank?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Personal Banker Trainee - Dorval (Full Time) | 890 Herron Road, Montreal, Quebec | 5 Dec | [Open](https://isitremote.com/job/50902775-personal-banker-trainee-dorval-full-time-at-td-bank?utm_source=github&utm_medium=list) |
@@ -305,7 +306,6 @@ The newest internships you can take from Canada, read from company career pages 
 | [Torstar](https://isitremote.com/company/torstar?utm_source=github&utm_medium=list) | Metroland Editorial Academic Internships - spring 2027 session | Toronto, ON, Canada | 1 Dec | [Open](https://isitremote.com/job/50524158-metroland-editorial-academic-internships-spring-2027-session-at-torsta?utm_source=github&utm_medium=list) |
 | [Bank of Montreal](https://isitremote.com/company/bank-of-montreal?utm_source=github&utm_medium=list) | BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary | Calgary, AB, CAN | 1 Dec | [Open](https://isitremote.com/job/50688523-bmo-capital-markets-summer-2028-investment-banking-analyst-intern-calg?utm_source=github&utm_medium=list) |
 | [Marvell](https://isitremote.com/company/marvell?utm_source=github&utm_medium=list) | Model Correlation & SI Intern (MS/PhD) – Co-Op 2027 | Ottawa, Canada | 1 Dec | [Open](https://isitremote.com/job/50805797-model-correlation-and-si-intern-ms-phd-co-op-2027-at-marvell?utm_source=github&utm_medium=list) |
-| [Saputo](https://isitremote.com/company/saputo?utm_source=github&utm_medium=list) | Intern, Process Engineering | Port Coquitlam, BC | 1 Dec | [Open](https://isitremote.com/job/50820180-intern-process-engineering-at-saputo?utm_source=github&utm_medium=list) |
 
 ---
 

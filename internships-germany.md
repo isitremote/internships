@@ -2,7 +2,7 @@
 
 The newest internships you can take from Germany, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 25 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=DE&utm_source=github&utm_medium=list).
+**Updated 26 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=DE&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
@@ -301,11 +301,11 @@ The newest internships you can take from Germany, read from company career pages
 | [GlobalFoundries](https://isitremote.com/company/globalfoundries?utm_source=github&utm_medium=list) | Werkstudent\*in im Bereich Customer Business Management | München | 15 Dec | [Open](https://isitremote.com/job/51002467-werkstudent-in-im-bereich-customer-business-management-at-globalfoundr?utm_source=github&utm_medium=list) |
 | [FormFactor](https://isitremote.com/company/formfactor?utm_source=github&utm_medium=list) | Werkstudent - Feinwerktechnik | Thiendorf, Germany | 15 Dec | [Open](https://isitremote.com/job/51034049-werkstudent-feinwerktechnik-at-formfactor?utm_source=github&utm_medium=list) |
 | [Neuberger Berman](https://isitremote.com/company/neuberger-berman?utm_source=github&utm_medium=list) | Intern - Germany Institutional | Frankfurt | 15 Dec | [Open](https://isitremote.com/job/51088087-intern-germany-institutional-at-neuberger-berman?utm_source=github&utm_medium=list) |
+| [John Wiley & Sons](https://isitremote.com/company/john-wiley-sons?utm_source=github&utm_medium=list) | Intern Editorial & Content Management | Weinheim, DEU | 15 Dec | [Open](https://isitremote.com/job/51100181-intern-editorial-and-content-management-at-john-wiley-and-sons?utm_source=github&utm_medium=list) |
 | [SAP IT Business Systeme](https://isitremote.com/company/sap-it-business-systeme?utm_source=github&utm_medium=list) | Master Thesis Student (f/m/d) – Enhance Forensic Strategy in Sovereign Environment | St.Leon-Rot, , Germany (hybrid) | 14 Dec | [Open](https://isitremote.com/job/50330414-master-thesis-student-f-m-d-enhance-forensic-strategy-in-sovereign-env?utm_source=github&utm_medium=list) |
 | [mute-labs GmbH](https://isitremote.com/company/mute-labs-gmbh?utm_source=github&utm_medium=list) | People & Culture and Office Management Intern (m/f/d) – Mandatory Internship (Pflichtpraktikum), 3–6 months on | Berlin | 14 Dec | [Open](https://isitremote.com/job/50299902-people-and-culture-and-office-management-intern-m-f-d-mandatory-intern?utm_source=github&utm_medium=list) |
 | [Roland Berger](https://isitremote.com/company/roland-berger?utm_source=github&utm_medium=list) | Boost Your Consulting Skills: WiSo x Roland Berger | Cologne, NRW, Germany | 14 Dec | [Open](https://isitremote.com/job/50444724-boost-your-consulting-skills-wiso-x-roland-berger-at-roland-berger?utm_source=github&utm_medium=list) |
 | [Agile Robots SE](https://isitremote.com/company/agile-robots-se?utm_source=github&utm_medium=list) | Working Student (m/f/d) Robot Software Integration & Testing | Munich, Bavaria, Germany | 14 Dec | [Open](https://isitremote.com/job/50423074-working-student-m-f-d-robot-software-integration-and-testing-at-agile?utm_source=github&utm_medium=list) |
-| [Fieldfisher Partnerschaft von Rechtsanwälten mbB](https://isitremote.com/company/fieldfisher-partnerschaft-von-rechtsanwalten-mbb?utm_source=github&utm_medium=list) | Referendare (m/w/d) \| Öffentliches Recht & Regulierungsrecht in Düsseldorf | Düsseldorf | 14 Dec | [Open](https://isitremote.com/job/50191113-referendare-m-w-d-offentliches-recht-and-regulierungsrecht-in-dusseldo?utm_source=github&utm_medium=list) |
 
 ---
 
