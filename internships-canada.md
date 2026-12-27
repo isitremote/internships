@@ -2,7 +2,7 @@
 
 The newest internships you can take from Canada, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 26 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
+**Updated 27 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |

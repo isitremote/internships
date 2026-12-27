@@ -2,7 +2,7 @@
 
 The newest internships you can take from India, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 26 December 2026.** Showing the 244 newest.
+**Updated 27 December 2026.** Showing the 243 newest.
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
@@ -219,7 +219,6 @@ The newest internships you can take from India, read from company career pages b
 | [Karya](https://isitremote.com/company/karya?utm_source=github&utm_medium=list) | Research Engineering Intern, AI Evaluations | Bengaluru, India | 2 Nov | [Open](https://isitremote.com/job/50522636-research-engineering-intern-ai-evaluations-at-karya?utm_source=github&utm_medium=list) |
 | [Connor, Clark & Lunn Financial Group Ltd.](https://isitremote.com/company/connor-clark-lunn-financial-group-ltd?utm_source=github&utm_medium=list) | Apprentice, Internal Communications | Gurugram, Haryana, India | 30 Oct | [Open](https://isitremote.com/job/50409523-apprentice-internal-communications-at-connor-clark-and-lunn-financial?utm_source=github&utm_medium=list) |
 | [Connor, Clark & Lunn Financial Group Ltd.](https://isitremote.com/company/connor-clark-lunn-financial-group-ltd?utm_source=github&utm_medium=list) | Apprentice, IT Operations | Gurugram, Haryana, India | 30 Oct | [Open](https://isitremote.com/job/50409524-apprentice-it-operations-at-connor-clark-and-lunn-financial-group-ltd?utm_source=github&utm_medium=list) |
-| [Avery Dennison](https://isitremote.com/company/avery-dennison?utm_source=github&utm_medium=list) | Internship - Customer Service (Bangalore) | Bangalore, Karnataka, India | 28 Oct | [Open](https://isitremote.com/job/50403823-internship-customer-service-bangalore-at-avery-dennison?utm_source=github&utm_medium=list) |
 | [Evora IT Solutions Pvt. Ltd.](https://isitremote.com/company/evora-it-solutions-pvt-ltd?utm_source=github&utm_medium=list) | Intern HR Operations | IN\_Bangalore | 23 Oct | [Open](https://isitremote.com/job/50247052-intern-hr-operations-at-evora-it-solutions-pvt-ltd?utm_source=github&utm_medium=list) |
 | [Maskoid Technologies](https://isitremote.com/company/maskoid-technologies?utm_source=github&utm_medium=list) | Digital Marketing Trainee – Training Program | Vadodara, , India | 21 Oct | [Open](https://isitremote.com/job/50521556-digital-marketing-trainee-training-program-at-maskoid-technologies?utm_source=github&utm_medium=list) |
 | [Paytm](https://isitremote.com/company/paytm?utm_source=github&utm_medium=list) | Talent Acquisition Intern - IT Recruitment | Noida, Uttar Pradesh | 20 Oct | [Open](https://isitremote.com/job/50169170-talent-acquisition-intern-it-recruitment-at-paytm?utm_source=github&utm_medium=list) |

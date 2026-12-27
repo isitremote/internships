@@ -2,7 +2,7 @@
 
 The newest internships you can take from Germany, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 26 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=DE&utm_source=github&utm_medium=list).
+**Updated 27 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=DE&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
@@ -178,7 +178,6 @@ The newest internships you can take from Germany, read from company career pages
 | [Airbus](https://isitremote.com/company/airbus?utm_source=github&utm_medium=list) | Working Student – Electrical Engineering - Digitalization & Automation (d/f/m) | Hamburg Area | 18 Dec | [Open](https://isitremote.com/job/50659118-working-student-electrical-engineering-digitalization-and-automation-d?utm_source=github&utm_medium=list) |
 | [Sartorius](https://isitremote.com/company/sartorius?utm_source=github&utm_medium=list) | Werkstudent Product Management (x\|w\|m) | Campus Goettingen | 18 Dec | [Open](https://isitremote.com/job/50705556-werkstudent-product-management-x-w-m-at-sartorius?utm_source=github&utm_medium=list) |
 | [Philips](https://isitremote.com/company/philips?utm_source=github&utm_medium=list) | Werkstudent Lean Management in der Produktion (all genders) | Hamburg | 18 Dec | [Open](https://isitremote.com/job/50709018-werkstudent-lean-management-in-der-produktion-all-genders-at-philips?utm_source=github&utm_medium=list) |
-| [Q ENERGY](https://isitremote.com/company/q-energy?utm_source=github&utm_medium=list) | Working Student - Cost Control & Data Analysis ( all genders) | Berlin, Germany | 18 Dec | [Open](https://isitremote.com/job/50736594-working-student-cost-control-and-data-analysis-all-genders-at-q-energy?utm_source=github&utm_medium=list) |
 | [GSK](https://isitremote.com/company/gsk?utm_source=github&utm_medium=list) | Praktikant/Werkstudent (m/w/d) Marketing & Digital Innovation | Munich - Office | 18 Dec | [Open](https://isitremote.com/job/50788141-praktikant-werkstudent-m-w-d-marketing-and-digital-innovation-at-gsk?utm_source=github&utm_medium=list) |
 | [Stanley Black & Decker](https://isitremote.com/company/stanley-black-decker?utm_source=github&utm_medium=list) | Werkstudent (m/w/d) Industrial Design | Rheingau-Taunus-Kreis, Idstein, Deutschland | 18 Dec | [Open](https://isitremote.com/job/50806548-werkstudent-m-w-d-industrial-design-at-stanley-black-and-decker?utm_source=github&utm_medium=list) |
 | [Dow Chemical Company](https://isitremote.com/company/dow-chemical-company?utm_source=github&utm_medium=list) | Campus internship 2027 – Advanced Digital Science and Engineering | Wiesbaden (DEU) | 18 Dec | [Open](https://isitremote.com/job/50882712-campus-internship-2027-advanced-digital-science-and-engineering-at-dow?utm_source=github&utm_medium=list) |
@@ -306,6 +305,7 @@ The newest internships you can take from Germany, read from company career pages
 | [mute-labs GmbH](https://isitremote.com/company/mute-labs-gmbh?utm_source=github&utm_medium=list) | People & Culture and Office Management Intern (m/f/d) – Mandatory Internship (Pflichtpraktikum), 3–6 months on | Berlin | 14 Dec | [Open](https://isitremote.com/job/50299902-people-and-culture-and-office-management-intern-m-f-d-mandatory-intern?utm_source=github&utm_medium=list) |
 | [Roland Berger](https://isitremote.com/company/roland-berger?utm_source=github&utm_medium=list) | Boost Your Consulting Skills: WiSo x Roland Berger | Cologne, NRW, Germany | 14 Dec | [Open](https://isitremote.com/job/50444724-boost-your-consulting-skills-wiso-x-roland-berger-at-roland-berger?utm_source=github&utm_medium=list) |
 | [Agile Robots SE](https://isitremote.com/company/agile-robots-se?utm_source=github&utm_medium=list) | Working Student (m/f/d) Robot Software Integration & Testing | Munich, Bavaria, Germany | 14 Dec | [Open](https://isitremote.com/job/50423074-working-student-m-f-d-robot-software-integration-and-testing-at-agile?utm_source=github&utm_medium=list) |
+| [Fieldfisher Partnerschaft von Rechtsanwälten mbB](https://isitremote.com/company/fieldfisher-partnerschaft-von-rechtsanwalten-mbb?utm_source=github&utm_medium=list) | Referendare (m/w/d) \| Öffentliches Recht & Regulierungsrecht in Düsseldorf | Düsseldorf | 14 Dec | [Open](https://isitremote.com/job/50191113-referendare-m-w-d-offentliches-recht-and-regulierungsrecht-in-dusseldo?utm_source=github&utm_medium=list) |
 
 ---
 
