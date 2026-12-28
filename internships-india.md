@@ -2,7 +2,7 @@
 
 The newest internships you can take from India, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 27 December 2026.** Showing the 243 newest.
+**Updated 28 December 2026.** Showing the 243 newest.
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
@@ -20,8 +20,8 @@ The newest internships you can take from India, read from company career pages b
 | [Guidewire](https://isitremote.com/company/guidewire?utm_source=github&utm_medium=list) | Marketplace and Technology Alliance Operations Intern | India - Bangalore | 23 Dec | [Open](https://isitremote.com/job/51049106-marketplace-and-technology-alliance-operations-intern-at-guidewire?utm_source=github&utm_medium=list) |
 | [Guidewire](https://isitremote.com/company/guidewire?utm_source=github&utm_medium=list) | Release Compliance Intern | India - Bangalore | 23 Dec | [Open](https://isitremote.com/job/51049107-release-compliance-intern-at-guidewire?utm_source=github&utm_medium=list) |
 | [HP Inc.](https://isitremote.com/company/hp-inc?utm_source=github&utm_medium=list) | College Intern | Bengaluru, Karnataka, India | 23 Dec | [Open](https://isitremote.com/job/51073100-college-intern-at-hp-inc?utm_source=github&utm_medium=list) |
+| [Ayvens](https://isitremote.com/company/ayvens?utm_source=github&utm_medium=list) | Intern-LOD2 Credit | Gurugram | 23 Dec | [Open](https://isitremote.com/job/51110537-intern-lod2-credit-at-ayvens?utm_source=github&utm_medium=list) |
 | [Prodigal](https://isitremote.com/company/prodigal?utm_source=github&utm_medium=list) | Founder's Office Intern (Talent) | Mumbai | 22 Dec | [Open](https://isitremote.com/job/50882454-founder-s-office-intern-talent-at-prodigal?utm_source=github&utm_medium=list) |
-| [Version 1](https://isitremote.com/company/version-1?utm_source=github&utm_medium=list) | Senior Business Analyst | Bengaluru, KA, India (hybrid) | 22 Dec | [Open](https://isitremote.com/job/50878166-senior-business-analyst-at-version-1?utm_source=github&utm_medium=list) |
 | [Schweitzer Engineering Laboratories](https://isitremote.com/company/schweitzer-engineering-laboratories?utm_source=github&utm_medium=list) | Designer Intern | India - Bengaluru | 22 Dec | [Open](https://isitremote.com/job/50839254-designer-intern-at-schweitzer-engineering-laboratories?utm_source=github&utm_medium=list) |
 | [Schweitzer Engineering Laboratories](https://isitremote.com/company/schweitzer-engineering-laboratories?utm_source=github&utm_medium=list) | Finance Intern | India - Bengaluru | 22 Dec | [Open](https://isitremote.com/job/50839366-finance-intern-at-schweitzer-engineering-laboratories?utm_source=github&utm_medium=list) |
 | [Aflatoun](https://isitremote.com/company/aflatoun?utm_source=github&utm_medium=list) | Regional Network Management Intern Asia | Remote: Bangladesh, China, Hong Kong +13 | 22 Dec | [Open](https://isitremote.com/job/50833056-regional-network-management-intern-asia-at-aflatoun?utm_source=github&utm_medium=list) |

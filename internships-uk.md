@@ -2,12 +2,13 @@
 
 The newest internships you can take from the UK, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 27 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
+**Updated 28 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
 | [NBCUniversal](https://isitremote.com/company/nbcuniversal?utm_source=github&utm_medium=list) | Creative Intern | London, , United Kingdom (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51081195-creative-intern-at-nbcuniversal?utm_source=github&utm_medium=list) |
 | [SLR Consulting](https://isitremote.com/company/slr-consulting?utm_source=github&utm_medium=list) | Apprentice Transport Planner | London UK | 24 Dec | [Open](https://isitremote.com/job/51099285-apprentice-transport-planner-at-slr-consulting?utm_source=github&utm_medium=list) |
+| [LEGO](https://isitremote.com/company/lego?utm_source=github&utm_medium=list) | Analytics Intern | London | 24 Dec | [Open](https://isitremote.com/job/51109513-analytics-intern-at-lego?utm_source=github&utm_medium=list) |
 | [DNA Payments](https://isitremote.com/company/dna-payments?utm_source=github&utm_medium=list) | Trainee Sales Representative - Southampton | Remote: United Kingdom | 23 Dec | [Open](https://isitremote.com/job/51071309-trainee-sales-representative-southampton-at-dna-payments?utm_source=github&utm_medium=list) |
 | [DNA Payments](https://isitremote.com/company/dna-payments?utm_source=github&utm_medium=list) | Trainee Sales Representative - Reading | Remote: United Kingdom | 23 Dec | [Open](https://isitremote.com/job/51071310-trainee-sales-representative-reading-at-dna-payments?utm_source=github&utm_medium=list) |
 | [DNA Payments](https://isitremote.com/company/dna-payments?utm_source=github&utm_medium=list) | Trainee Sales Representative - Nottingham | Remote: United Kingdom | 23 Dec | [Open](https://isitremote.com/job/51071311-trainee-sales-representative-nottingham-at-dna-payments?utm_source=github&utm_medium=list) |
@@ -52,7 +53,6 @@ The newest internships you can take from the UK, read from company career pages 
 | [Zeiss](https://isitremote.com/company/zeiss?utm_source=github&utm_medium=list) | HR Intern | Cambridge/GB | 22 Dec | [Open](https://isitremote.com/job/50921070-hr-intern-at-zeiss?utm_source=github&utm_medium=list) |
 | [Centrica](https://isitremote.com/company/centrica?utm_source=github&utm_medium=list) | Trainee Kitchen Appliance Engineer | Flexible | 22 Dec | [Open](https://isitremote.com/job/51087006-trainee-kitchen-appliance-engineer-at-centrica?utm_source=github&utm_medium=list) |
 | [Gravitee](https://isitremote.com/company/gravitee?utm_source=github&utm_medium=list) | Business & Technology Apprentice | London, United Kingdom (hybrid) | 21 Dec | [Open](https://isitremote.com/job/50825338-business-and-technology-apprentice-at-gravitee?utm_source=github&utm_medium=list) |
-| [Financial Times](https://isitremote.com/company/financial-times?utm_source=github&utm_medium=list) | FT Operations Intern (6 month, starting January 2027) | United Kingdom | 21 Dec | [Open](https://isitremote.com/job/50829555-ft-operations-intern-6-month-starting-january-2027-at-financial-times?utm_source=github&utm_medium=list) |
 | [Thermulon](https://isitremote.com/company/thermulon?utm_source=github&utm_medium=list) | Chemical Engineering Intern - Year 2/3 Student (12-Month Placement) | London, England, United Kingdom | 21 Dec | [Open](https://isitremote.com/job/50843811-chemical-engineering-intern-year-2-3-student-12-month-placement-at-the?utm_source=github&utm_medium=list) |
 | [Mars](https://isitremote.com/company/mars?utm_source=github&utm_medium=list) | Engineering Apprentice - Mars Wrigley - Slough | GBR-Berkshire-Slough | 19 Dec | [Open](https://isitremote.com/job/50918314-engineering-apprentice-mars-wrigley-slough-at-mars?utm_source=github&utm_medium=list) |
 | [Mars](https://isitremote.com/company/mars?utm_source=github&utm_medium=list) | Operations Apprentice - Mars Wrigley - Slough | GBR-Berkshire-Slough | 19 Dec | [Open](https://isitremote.com/job/50918315-operations-apprentice-mars-wrigley-slough-at-mars?utm_source=github&utm_medium=list) |
