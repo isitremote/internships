@@ -2,10 +2,11 @@
 
 The newest internships you can take from Canada, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 28 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
+**Updated 29 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
+| [Coalition, Inc.](https://isitremote.com/company/coalition-inc?utm_source=github&utm_medium=list) | Actuarial Analyst Intern | Remote: Canada | 28 Dec | [Open](https://isitremote.com/job/51120657-actuarial-analyst-intern-at-coalition-inc?utm_source=github&utm_medium=list) |
 | [QSL](https://isitremote.com/company/qsl?utm_source=github&utm_medium=list) | Stagiaire, Ressources humaines | Québec, QC, Canada | 24 Dec | [Open](https://isitremote.com/job/51088065-stagiaire-ressources-humaines-at-qsl?utm_source=github&utm_medium=list) |
 | [QSL](https://isitremote.com/company/qsl?utm_source=github&utm_medium=list) | Stagiaire, Génie civil | Québec, QC, Canada | 24 Dec | [Open](https://isitremote.com/job/51088066-stagiaire-genie-civil-at-qsl?utm_source=github&utm_medium=list) |
 | [Kensington](https://isitremote.com/company/kensington?utm_source=github&utm_medium=list) | Intern - QA & Support | Toronto, ON, Canada | 24 Dec | [Open](https://isitremote.com/job/51088042-intern-qa-and-support-at-kensington?utm_source=github&utm_medium=list) |
@@ -305,7 +306,6 @@ The newest internships you can take from Canada, read from company career pages 
 | [Axis Communications AB](https://isitremote.com/company/axis-communications-ab?utm_source=github&utm_medium=list) | Professional Services Intern | Canada - BC - Vancouver | 2 Dec | [Open](https://isitremote.com/job/51054315-professional-services-intern-at-axis-communications-ab?utm_source=github&utm_medium=list) |
 | [Torstar](https://isitremote.com/company/torstar?utm_source=github&utm_medium=list) | Metroland Editorial Academic Internships - spring 2027 session | Toronto, ON, Canada | 1 Dec | [Open](https://isitremote.com/job/50524158-metroland-editorial-academic-internships-spring-2027-session-at-torsta?utm_source=github&utm_medium=list) |
 | [Bank of Montreal](https://isitremote.com/company/bank-of-montreal?utm_source=github&utm_medium=list) | BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary | Calgary, AB, CAN | 1 Dec | [Open](https://isitremote.com/job/50688523-bmo-capital-markets-summer-2028-investment-banking-analyst-intern-calg?utm_source=github&utm_medium=list) |
-| [Marvell](https://isitremote.com/company/marvell?utm_source=github&utm_medium=list) | Model Correlation & SI Intern (MS/PhD) – Co-Op 2027 | Ottawa, Canada | 1 Dec | [Open](https://isitremote.com/job/50805797-model-correlation-and-si-intern-ms-phd-co-op-2027-at-marvell?utm_source=github&utm_medium=list) |
 
 ---
 

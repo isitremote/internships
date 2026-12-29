@@ -2,14 +2,14 @@
 
 The newest internships you can take from India, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 28 December 2026.** Showing the 243 newest.
+**Updated 29 December 2026.** Showing the 242 newest.
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
+| [Sarvam](https://isitremote.com/company/sarvam?utm_source=github&utm_medium=list) | Customer Experience Intern | Bengaluru | 28 Dec | [Open](https://isitremote.com/job/51118544-customer-experience-intern-at-sarvam?utm_source=github&utm_medium=list) |
 | [Oaknorth](https://isitremote.com/company/oaknorth?utm_source=github&utm_medium=list) | Intern - Finance (Regulatory Reporting) | Gurugram (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51086232-intern-finance-regulatory-reporting-at-oaknorth?utm_source=github&utm_medium=list) |
 | [Glean](https://isitremote.com/company/glean?utm_source=github&utm_medium=list) | CA Industrial Trainee | Bangalore, India | 24 Dec | [Open](https://isitremote.com/job/51079740-ca-industrial-trainee-at-glean?utm_source=github&utm_medium=list) |
 | [Rubrik Job Board](https://isitremote.com/company/rubrik-job-board?utm_source=github&utm_medium=list) | Product Management Intern | Bangalore | 24 Dec | [Open](https://isitremote.com/job/51079499-product-management-intern-at-rubrik-job-board?utm_source=github&utm_medium=list) |
-| [Version 1](https://isitremote.com/company/version-1?utm_source=github&utm_medium=list) | Scrum Master | Bengaluru, KA, India (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51079606-scrum-master-at-version-1?utm_source=github&utm_medium=list) |
 | [Salesforce](https://isitremote.com/company/salesforce?utm_source=github&utm_medium=list) | Summer 2027 Intern- Technical Support | India - Bangalore | 24 Dec | [Open](https://isitremote.com/job/51070681-summer-2027-intern-technical-support-at-salesforce?utm_source=github&utm_medium=list) |
 | [Lilly USA](https://isitremote.com/company/lilly-usa?utm_source=github&utm_medium=list) | Intern - Finance | India, Guragon, Haryana | 24 Dec | [Open](https://isitremote.com/job/51074648-intern-finance-at-lilly-usa?utm_source=github&utm_medium=list) |
 | [Innovaccer Analytics](https://isitremote.com/company/innovaccer-analytics?utm_source=github&utm_medium=list) | Apprentice - Talent Acquisition (Night Shift) | Noida, Uttar Pradesh, India | 24 Dec | [Open](https://isitremote.com/job/51084450-apprentice-talent-acquisition-night-shift-at-innovaccer-analytics?utm_source=github&utm_medium=list) |
@@ -248,7 +248,6 @@ The newest internships you can take from India, read from company career pages b
 | [CloudSEK](https://isitremote.com/company/cloudsek?utm_source=github&utm_medium=list) | Security Consultant Intern | Bengaluru, Karnataka, India | 14 Jul | [Open](https://isitremote.com/job/50521908-security-consultant-intern-at-cloudsek?utm_source=github&utm_medium=list) |
 | [Sika AG](https://isitremote.com/company/sika-ag?utm_source=github&utm_medium=list) | NAPS Electrician | Jhagadia, GJ, India | 10 Jul | [Open](https://isitremote.com/job/50377850-naps-electrician-at-sika-ag?utm_source=github&utm_medium=list) |
 | [Five9](https://isitremote.com/company/five9?utm_source=github&utm_medium=list) | Apprentice- HR | India, Bengaluru (Hybrid) (hybrid) | 1 Jul | [Open](https://isitremote.com/job/50385831-apprentice-hr-at-five9?utm_source=github&utm_medium=list) |
-| [VROUTES](https://isitremote.com/company/vroutes?utm_source=github&utm_medium=list) | Associate Capital Market- Internship ( Paid) | Mumbai, MH, India | 30 Jun | [Open](https://isitremote.com/job/50520388-associate-capital-market-internship-paid-at-vroutes?utm_source=github&utm_medium=list) |
 
 ---
 
