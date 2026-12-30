@@ -2,10 +2,11 @@
 
 The newest internships you can take from the UK, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 29 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
+**Updated 30 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
+| [The Boeing Company](https://isitremote.com/company/the-boeing-company?utm_source=github&utm_medium=list) | Talent Acquisition Intern - 12 Month Placement | GBR - Bristol, UK | 29 Dec | [Open](https://isitremote.com/job/51138714-talent-acquisition-intern-12-month-placement-at-the-boeing-company?utm_source=github&utm_medium=list) |
 | [NBCUniversal](https://isitremote.com/company/nbcuniversal?utm_source=github&utm_medium=list) | Creative Intern | London, , United Kingdom (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51081195-creative-intern-at-nbcuniversal?utm_source=github&utm_medium=list) |
 | [SLR Consulting](https://isitremote.com/company/slr-consulting?utm_source=github&utm_medium=list) | Apprentice Transport Planner | London UK | 24 Dec | [Open](https://isitremote.com/job/51099285-apprentice-transport-planner-at-slr-consulting?utm_source=github&utm_medium=list) |
 | [LEGO](https://isitremote.com/company/lego?utm_source=github&utm_medium=list) | Analytics Intern | London | 24 Dec | [Open](https://isitremote.com/job/51109513-analytics-intern-at-lego?utm_source=github&utm_medium=list) |
@@ -153,6 +154,7 @@ The newest internships you can take from the UK, read from company career pages 
 | [Keyrock](https://isitremote.com/company/keyrock?utm_source=github&utm_medium=list) | Innovation Quant Developer Intern (DeFi/Corporate Development) - London | London; London; London OR Brussels | 6 Dec | [Open](https://isitremote.com/job/50515141-innovation-quant-developer-intern-defi-corporate-development-london-at?utm_source=github&utm_medium=list) |
 | [Abbott](https://isitremote.com/company/abbott?utm_source=github&utm_medium=list) | Marketing Internship (ANI) | United Kingdom - Maidenhead | 5 Dec | [Open](https://isitremote.com/job/50933682-marketing-internship-ani-at-abbott?utm_source=github&utm_medium=list) |
 | [Abbott](https://isitremote.com/company/abbott?utm_source=github&utm_medium=list) | Commercial Excellence Internship (ANI) | United Kingdom - Maidenhead | 5 Dec | [Open](https://isitremote.com/job/50933683-commercial-excellence-internship-ani-at-abbott?utm_source=github&utm_medium=list) |
+| [Abbott](https://isitremote.com/company/abbott?utm_source=github&utm_medium=list) | Strategic Solutions and Marketing Internship (CRM) | Remote: United Kingdom | 5 Dec | [Open](https://isitremote.com/job/50933686-strategic-solutions-and-marketing-internship-crm-at-abbott?utm_source=github&utm_medium=list) |
 | [Abbott](https://isitremote.com/company/abbott?utm_source=github&utm_medium=list) | Salesforce Excellence Internship (ADC Commercial) | United Kingdom - Maidenhead | 5 Dec | [Open](https://isitremote.com/job/50933688-salesforce-excellence-internship-adc-commercial-at-abbott?utm_source=github&utm_medium=list) |
 | [Teza Technologies](https://isitremote.com/company/teza-technologies?utm_source=github&utm_medium=list) | Teza 2027 "Quantitative Research" Internship | London; Yerevan; Austin | 4 Dec | [Open](https://isitremote.com/job/50521021-teza-2027-quantitative-research-internship-at-teza-technologies?utm_source=github&utm_medium=list) |
 | [Pulse Advertising LTD](https://isitremote.com/company/pulse-advertising-ltd?utm_source=github&utm_medium=list) | Coordinator (Mandarin Speaking), Influencer Marketing | London | 4 Dec | [Open](https://isitremote.com/job/50294499-coordinator-mandarin-speaking-influencer-marketing-at-pulse-advertisin?utm_source=github&utm_medium=list) |
@@ -304,8 +306,6 @@ The newest internships you can take from the UK, read from company career pages 
 | [Leonardo](https://isitremote.com/company/leonardo?utm_source=github&utm_medium=list) | Aerospace Mechanical Technical Support Apprentice (Level 3) | GB - Yeovil - Lysander Rd | 23 Nov | [Open](https://isitremote.com/job/50923585-aerospace-mechanical-technical-support-apprentice-level-3-at-leonardo?utm_source=github&utm_medium=list) |
 | [Chanel](https://isitremote.com/company/chanel?utm_source=github&utm_medium=list) | Internship - Cyber Transformation Officer GISEC | London | 23 Nov | [Open](https://isitremote.com/job/50975485-internship-cyber-transformation-officer-gisec-at-chanel?utm_source=github&utm_medium=list) |
 | [Procter & Gamble](https://isitremote.com/company/procter-gamble?utm_source=github&utm_medium=list) | Commercial Internship Week 2027 (North) Event | Harrogate | 23 Nov | [Open](https://isitremote.com/job/50990129-commercial-internship-week-2027-north-event-at-procter-and-gamble?utm_source=github&utm_medium=list) |
-| [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Trainee Sales Advisor | Leeds - Whitehall | 23 Nov | [Open](https://isitremote.com/job/51000693-trainee-sales-advisor-at-marsh?utm_source=github&utm_medium=list) |
-| [Marsh](https://isitremote.com/company/marsh?utm_source=github&utm_medium=list) | Trainee Multinational Insurance Coordinator | Norwich - Willow | 23 Nov | [Open](https://isitremote.com/job/51000722-trainee-multinational-insurance-coordinator-at-marsh?utm_source=github&utm_medium=list) |
 
 ---
 

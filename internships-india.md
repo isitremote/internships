@@ -2,10 +2,11 @@
 
 The newest internships you can take from India, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 29 December 2026.** Showing the 242 newest.
+**Updated 30 December 2026.** Showing the 244 newest.
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
+| [Better Mortgage](https://isitremote.com/company/better-mortgage?utm_source=github&utm_medium=list) | Finance Intern(T&E) | Remote: India | 29 Dec | [Open](https://isitremote.com/job/51136693-finance-intern-t-and-e-at-better-mortgage?utm_source=github&utm_medium=list) |
 | [Sarvam](https://isitremote.com/company/sarvam?utm_source=github&utm_medium=list) | Customer Experience Intern | Bengaluru | 28 Dec | [Open](https://isitremote.com/job/51118544-customer-experience-intern-at-sarvam?utm_source=github&utm_medium=list) |
 | [Oaknorth](https://isitremote.com/company/oaknorth?utm_source=github&utm_medium=list) | Intern - Finance (Regulatory Reporting) | Gurugram (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51086232-intern-finance-regulatory-reporting-at-oaknorth?utm_source=github&utm_medium=list) |
 | [Glean](https://isitremote.com/company/glean?utm_source=github&utm_medium=list) | CA Industrial Trainee | Bangalore, India | 24 Dec | [Open](https://isitremote.com/job/51079740-ca-industrial-trainee-at-glean?utm_source=github&utm_medium=list) |
@@ -67,6 +68,8 @@ The newest internships you can take from India, read from company career pages b
 | [Span](https://isitremote.com/company/span?utm_source=github&utm_medium=list) | Intern - Finance | Bengaluru | 8 Dec | [Open](https://isitremote.com/job/50409018-intern-finance-at-span?utm_source=github&utm_medium=list) |
 | [Innovaccer Analytics](https://isitremote.com/company/innovaccer-analytics?utm_source=github&utm_medium=list) | 1009-Intern - Growth Strategy | Noida, Uttar Pradesh, India | 8 Dec | [Open](https://isitremote.com/job/50236010-1009-intern-growth-strategy-at-innovaccer-analytics?utm_source=github&utm_medium=list) |
 | [Cynet Corp](https://isitremote.com/company/cynet-corp?utm_source=github&utm_medium=list) | Trainee Healthcare Recruiter | Dehradun, Uttarakhand, India; Mohali, Haryana, India | 8 Dec | [Open](https://isitremote.com/job/50735573-trainee-healthcare-recruiter-at-cynet-corp?utm_source=github&utm_medium=list) |
+| [Target](https://isitremote.com/company/target?utm_source=github&utm_medium=list) | Apprentice - Retail Ops | L4 Manyata Embassy Business Park Racenahali Nagawara Villages Outer Ring Rd Bangalore 540065 | 8 Dec | [Open](https://isitremote.com/job/50941283-apprentice-retail-ops-at-target?utm_source=github&utm_medium=list) |
+| [Target](https://isitremote.com/company/target?utm_source=github&utm_medium=list) | Apprentice - Technology | L4 Manyata Embassy Business Park Racenahali Nagawara Villages Outer Ring Rd Bangalore 540065 | 8 Dec | [Open](https://isitremote.com/job/50941284-apprentice-technology-at-target?utm_source=github&utm_medium=list) |
 | [Airbus](https://isitremote.com/company/airbus?utm_source=github&utm_medium=list) | Retrofit Solutions Associate Engineer - Intern | Bangalore Area | 6 Dec | [Open](https://isitremote.com/job/50659925-retrofit-solutions-associate-engineer-intern-at-airbus?utm_source=github&utm_medium=list) |
 | [Airbus](https://isitremote.com/company/airbus?utm_source=github&utm_medium=list) | Retrofit Solutions Associate Engineer - Intern | Bangalore Area | 6 Dec | [Open](https://isitremote.com/job/50659926-retrofit-solutions-associate-engineer-intern-at-airbus?utm_source=github&utm_medium=list) |
 | [SambaNova](https://isitremote.com/company/sambanova?utm_source=github&utm_medium=list) | Cloud Platform Engineer Intern (India) | Bengaluru, Karnataka, India | 4 Dec | [Open](https://isitremote.com/job/50405446-cloud-platform-engineer-intern-india-at-sambanova?utm_source=github&utm_medium=list) |
@@ -247,7 +250,6 @@ The newest internships you can take from India, read from company career pages b
 | [Fresh Prints](https://isitremote.com/company/fresh-prints?utm_source=github&utm_medium=list) | Inside Sales Intern | Remote: India | 30 Jul | [Open](https://isitremote.com/job/50077043-inside-sales-intern-at-fresh-prints?utm_source=github&utm_medium=list) |
 | [CloudSEK](https://isitremote.com/company/cloudsek?utm_source=github&utm_medium=list) | Security Consultant Intern | Bengaluru, Karnataka, India | 14 Jul | [Open](https://isitremote.com/job/50521908-security-consultant-intern-at-cloudsek?utm_source=github&utm_medium=list) |
 | [Sika AG](https://isitremote.com/company/sika-ag?utm_source=github&utm_medium=list) | NAPS Electrician | Jhagadia, GJ, India | 10 Jul | [Open](https://isitremote.com/job/50377850-naps-electrician-at-sika-ag?utm_source=github&utm_medium=list) |
-| [Five9](https://isitremote.com/company/five9?utm_source=github&utm_medium=list) | Apprentice- HR | India, Bengaluru (Hybrid) (hybrid) | 1 Jul | [Open](https://isitremote.com/job/50385831-apprentice-hr-at-five9?utm_source=github&utm_medium=list) |
 
 ---
 
