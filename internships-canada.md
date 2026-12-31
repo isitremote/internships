@@ -2,15 +2,18 @@
 
 The newest internships you can take from Canada, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 30 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
+**Updated 31 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=CA&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
+| [Ryder System](https://isitremote.com/company/ryder-system?utm_source=github&utm_medium=list) | Technician Trainee | CAN - Hamilton ON L8H 7P5 | 31 Dec | [Open](https://isitremote.com/job/51152143-technician-trainee-at-ryder-system?utm_source=github&utm_medium=list) |
+| [Huawei Technologies Canada Co., Ltd.](https://isitremote.com/company/huawei-technologies-canada-co-ltd?utm_source=github&utm_medium=list) | Co-op Engineer - Compiler | Markham, 19 Allstate Parkway | 30 Dec | [Open](https://isitremote.com/job/51141138-co-op-engineer-compiler-at-huawei-technologies-canada-co-ltd?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Personal Banking Associate Trainee | Camrose, Alberta | 30 Dec | [Open](https://isitremote.com/job/51129370-personal-banking-associate-trainee-at-td-bank?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Personal Banking Associate Trainee - Mandarin and/or Cantonese | Markham Ontario | 30 Dec | [Open](https://isitremote.com/job/51129371-personal-banking-associate-trainee-mandarin-and-or-cantonese-at-td-ban?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Personal Banking Associate Trainee | Calgary, Alberta | 30 Dec | [Open](https://isitremote.com/job/51129386-personal-banking-associate-trainee-at-td-bank?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Personal Banking Associate Trainee | Richmond Hill, Ontario | 30 Dec | [Open](https://isitremote.com/job/51129423-personal-banking-associate-trainee-at-td-bank?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Personal Banking Associate Trainee | Richmond Hill, Ontario | 30 Dec | [Open](https://isitremote.com/job/51129424-personal-banking-associate-trainee-at-td-bank?utm_source=github&utm_medium=list) |
+| [Ryder System](https://isitremote.com/company/ryder-system?utm_source=github&utm_medium=list) | Diesel Truck Technician Trainee | CAN - Burlington ON L7N 3G2 | 30 Dec | [Open](https://isitremote.com/job/51152195-diesel-truck-technician-trainee-at-ryder-system?utm_source=github&utm_medium=list) |
 | [Turner & Townsend](https://isitremote.com/company/turner-townsend?utm_source=github&utm_medium=list) | Digital Co-op/Intern | Toronto, Canada, Canada (hybrid) | 29 Dec | [Open](https://isitremote.com/job/51126450-digital-co-op-intern-at-turner-and-townsend?utm_source=github&utm_medium=list) |
 | [Coalition, Inc.](https://isitremote.com/company/coalition-inc?utm_source=github&utm_medium=list) | Actuarial Analyst Intern | Remote: Canada | 28 Dec | [Open](https://isitremote.com/job/51120657-actuarial-analyst-intern-at-coalition-inc?utm_source=github&utm_medium=list) |
 | [TD Bank](https://isitremote.com/company/td-bank?utm_source=github&utm_medium=list) | Personal Banking Associate Trainee (Full time)- St-Romuald, South shore of Quebec city | Saint-Romuald, Québec | 25 Dec | [Open](https://isitremote.com/job/51129488-personal-banking-associate-trainee-full-time-st-romuald-south-shore-of?utm_source=github&utm_medium=list) |
@@ -303,9 +306,6 @@ The newest internships you can take from Canada, read from company career pages 
 | [Klick](https://isitremote.com/company/klick?utm_source=github&utm_medium=list) | Associate Data Solutions Consultant, Summer 2027 | Toronto, Ontario, Canada (hybrid) | 2 Dec | [Open](https://isitremote.com/job/50478587-associate-data-solutions-consultant-summer-2027-at-klick?utm_source=github&utm_medium=list) |
 | [Klick](https://isitremote.com/company/klick?utm_source=github&utm_medium=list) | Assistant Medical Writer, Summer 2027 | Toronto, Ontario, Canada (hybrid) | 2 Dec | [Open](https://isitremote.com/job/50478588-assistant-medical-writer-summer-2027-at-klick?utm_source=github&utm_medium=list) |
 | [Klick](https://isitremote.com/company/klick?utm_source=github&utm_medium=list) | Media Planning Coordinator, Summer 2027 | Toronto, Ontario, Canada (hybrid) | 2 Dec | [Open](https://isitremote.com/job/50478589-media-planning-coordinator-summer-2027-at-klick?utm_source=github&utm_medium=list) |
-| [Klick](https://isitremote.com/company/klick?utm_source=github&utm_medium=list) | Paid Search Coordinator, Summer 2027 | Toronto, Ontario, Canada (hybrid) | 2 Dec | [Open](https://isitremote.com/job/50478590-paid-search-coordinator-summer-2027-at-klick?utm_source=github&utm_medium=list) |
-| [Klick](https://isitremote.com/company/klick?utm_source=github&utm_medium=list) | Paid Social Coordinator, Summer 2027 | Toronto, Ontario, Canada (hybrid) | 2 Dec | [Open](https://isitremote.com/job/50478591-paid-social-coordinator-summer-2027-at-klick?utm_source=github&utm_medium=list) |
-| [Klick](https://isitremote.com/company/klick?utm_source=github&utm_medium=list) | Programmatic Coordinator, Summer 2027 | Toronto, Ontario, Canada (hybrid) | 2 Dec | [Open](https://isitremote.com/job/50478592-programmatic-coordinator-summer-2027-at-klick?utm_source=github&utm_medium=list) |
 
 ---
 

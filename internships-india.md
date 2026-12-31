@@ -2,12 +2,15 @@
 
 The newest internships you can take from India, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 30 December 2026.** Showing the 244 newest.
+**Updated 31 December 2026.** Showing the 247 newest.
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
+| [Binance](https://isitremote.com/company/binance?utm_source=github&utm_medium=list) | Binance Accelerator Program - VIP & Institutional Sales Intern | India | 30 Dec | [Open](https://isitremote.com/job/51143743-binance-accelerator-program-vip-and-institutional-sales-intern-at-bina?utm_source=github&utm_medium=list) |
+| [Oaknorth](https://isitremote.com/company/oaknorth?utm_source=github&utm_medium=list) | Intern - Internal Audit | Gurugram (hybrid) | 30 Dec | [Open](https://isitremote.com/job/51148839-intern-internal-audit-at-oaknorth?utm_source=github&utm_medium=list) |
 | [Better Mortgage](https://isitremote.com/company/better-mortgage?utm_source=github&utm_medium=list) | Finance Intern(T&E) | Remote: India | 29 Dec | [Open](https://isitremote.com/job/51136693-finance-intern-t-and-e-at-better-mortgage?utm_source=github&utm_medium=list) |
 | [Sarvam](https://isitremote.com/company/sarvam?utm_source=github&utm_medium=list) | Customer Experience Intern | Bengaluru | 28 Dec | [Open](https://isitremote.com/job/51118544-customer-experience-intern-at-sarvam?utm_source=github&utm_medium=list) |
+| [Citi](https://isitremote.com/company/citi?utm_source=github&utm_medium=list) | India Apprenticeship Program - Commercial Banking | Mumbai Maharashtra India | 25 Dec | [Open](https://isitremote.com/job/51152991-india-apprenticeship-program-commercial-banking-at-citi?utm_source=github&utm_medium=list) |
 | [Oaknorth](https://isitremote.com/company/oaknorth?utm_source=github&utm_medium=list) | Intern - Finance (Regulatory Reporting) | Gurugram (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51086232-intern-finance-regulatory-reporting-at-oaknorth?utm_source=github&utm_medium=list) |
 | [Glean](https://isitremote.com/company/glean?utm_source=github&utm_medium=list) | CA Industrial Trainee | Bangalore, India | 24 Dec | [Open](https://isitremote.com/job/51079740-ca-industrial-trainee-at-glean?utm_source=github&utm_medium=list) |
 | [Rubrik Job Board](https://isitremote.com/company/rubrik-job-board?utm_source=github&utm_medium=list) | Product Management Intern | Bangalore | 24 Dec | [Open](https://isitremote.com/job/51079499-product-management-intern-at-rubrik-job-board?utm_source=github&utm_medium=list) |

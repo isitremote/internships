@@ -2,10 +2,11 @@
 
 The newest internships you can take from the UK, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 30 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
+**Updated 31 December 2026.** Showing the 300 newest; [see all of them, with filters](https://isitremote.com/internships?near=GB&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
+| [Portico](https://isitremote.com/company/portico?utm_source=github&utm_medium=list) | Trainee Lettings Consultant | London, United Kingdom | 30 Dec | [Open](https://isitremote.com/job/51149749-trainee-lettings-consultant-at-portico?utm_source=github&utm_medium=list) |
 | [The Boeing Company](https://isitremote.com/company/the-boeing-company?utm_source=github&utm_medium=list) | Talent Acquisition Intern - 12 Month Placement | GBR - Bristol, UK | 29 Dec | [Open](https://isitremote.com/job/51138714-talent-acquisition-intern-12-month-placement-at-the-boeing-company?utm_source=github&utm_medium=list) |
 | [NBCUniversal](https://isitremote.com/company/nbcuniversal?utm_source=github&utm_medium=list) | Creative Intern | London, , United Kingdom (hybrid) | 24 Dec | [Open](https://isitremote.com/job/51081195-creative-intern-at-nbcuniversal?utm_source=github&utm_medium=list) |
 | [SLR Consulting](https://isitremote.com/company/slr-consulting?utm_source=github&utm_medium=list) | Apprentice Transport Planner | London UK | 24 Dec | [Open](https://isitremote.com/job/51099285-apprentice-transport-planner-at-slr-consulting?utm_source=github&utm_medium=list) |
@@ -305,7 +306,6 @@ The newest internships you can take from the UK, read from company career pages 
 | [Leonardo](https://isitremote.com/company/leonardo?utm_source=github&utm_medium=list) | Aerospace Manufacturing Machinist Apprentice (Level 3) | GB - Yeovil - Lysander Rd | 23 Nov | [Open](https://isitremote.com/job/50923584-aerospace-manufacturing-machinist-apprentice-level-3-at-leonardo?utm_source=github&utm_medium=list) |
 | [Leonardo](https://isitremote.com/company/leonardo?utm_source=github&utm_medium=list) | Aerospace Mechanical Technical Support Apprentice (Level 3) | GB - Yeovil - Lysander Rd | 23 Nov | [Open](https://isitremote.com/job/50923585-aerospace-mechanical-technical-support-apprentice-level-3-at-leonardo?utm_source=github&utm_medium=list) |
 | [Chanel](https://isitremote.com/company/chanel?utm_source=github&utm_medium=list) | Internship - Cyber Transformation Officer GISEC | London | 23 Nov | [Open](https://isitremote.com/job/50975485-internship-cyber-transformation-officer-gisec-at-chanel?utm_source=github&utm_medium=list) |
-| [Procter & Gamble](https://isitremote.com/company/procter-gamble?utm_source=github&utm_medium=list) | Commercial Internship Week 2027 (North) Event | Harrogate | 23 Nov | [Open](https://isitremote.com/job/50990129-commercial-internship-week-2027-north-event-at-procter-and-gamble?utm_source=github&utm_medium=list) |
 
 ---
 
