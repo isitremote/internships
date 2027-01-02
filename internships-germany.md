@@ -2,7 +2,7 @@
 
 The newest internships you can take from Germany, read from company career pages by [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list) and refreshed every day; closed jobs drop off. [Back to all lists](README.md).
 
-**Updated 1 January 2027.** Showing 300 of the newest, at most 5 per company; [see all of them, with filters](https://isitremote.com/internships?near=DE&utm_source=github&utm_medium=list).
+**Updated 2 January 2027.** Showing 300 of the newest, at most 5 per company; [see all of them, with filters](https://isitremote.com/internships?near=DE&utm_source=github&utm_medium=list).
 
 | Company | Role | Where | Posted | Details |
 | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@ The newest internships you can take from Germany, read from company career pages
 | [Baxter International](https://isitremote.com/company/baxter-international?utm_source=github&utm_medium=list) | Werkstudent (m/w/d) - R&D Sustaining | Saalfeld, Thuringia | 24 Dec | [Open](https://isitremote.com/job/51112051-werkstudent-m-w-d-r-and-d-sustaining-at-baxter-international?utm_source=github&utm_medium=list) |
 | [Accenture](https://isitremote.com/company/accenture?utm_source=github&utm_medium=list) | Trainee Business Analyse (all genders) | Kronberg Campus Kronberg 1 | 24 Dec | [Open](https://isitremote.com/job/51132774-trainee-business-analyse-all-genders-at-accenture?utm_source=github&utm_medium=list) |
 | [Richemont](https://isitremote.com/company/richemont?utm_source=github&utm_medium=list) | Operations and Commercial Management Trainee (m/w/d) | MUNICH | 24 Dec | [Open](https://isitremote.com/job/51133202-operations-and-commercial-management-trainee-m-w-d-at-richemont?utm_source=github&utm_medium=list) |
+| [Cognex](https://isitremote.com/company/cognex?utm_source=github&utm_medium=list) | Student Worker - Intern Software Engineering | Aachen, Germany | 24 Dec | [Open](https://isitremote.com/job/51169887-student-worker-intern-software-engineering-at-cognex?utm_source=github&utm_medium=list) |
 | [Stelp](https://isitremote.com/company/stelp?utm_source=github&utm_medium=list) | Werkstudent:in (m/w/d) Social Media & Kommunikation STELP Events & Café LOVD | Stuttgart | 23 Dec | [Open](https://isitremote.com/job/51071630-werkstudent-in-m-w-d-social-media-and-kommunikation-stelp-events-and-c?utm_source=github&utm_medium=list) |
 | [Via](https://isitremote.com/company/via?utm_source=github&utm_medium=list) | Business Development Working Student (German-speaking) | Berlin, Germany | 23 Dec | [Open](https://isitremote.com/job/51061118-business-development-working-student-german-speaking-at-via?utm_source=github&utm_medium=list) |
 | [Yepoda](https://isitremote.com/company/yepoda?utm_source=github&utm_medium=list) | Trade Marketing Intern (m/f/d) | Berlin (hybrid) | 23 Dec | [Open](https://isitremote.com/job/51072010-trade-marketing-intern-m-f-d-at-yepoda?utm_source=github&utm_medium=list) |
@@ -305,7 +306,6 @@ The newest internships you can take from Germany, read from company career pages
 | [Digital Charging Solutions GmbH](https://isitremote.com/company/digital-charging-solutions-gmbh?utm_source=github&utm_medium=list) | Intern Enterprise IT (f/m/d) | Munich | 10 Dec | [Open](https://isitremote.com/job/50413939-intern-enterprise-it-f-m-d-at-digital-charging-solutions-gmbh?utm_source=github&utm_medium=list) |
 | [Riedel Bau AG](https://isitremote.com/company/riedel-bau-ag?utm_source=github&utm_medium=list) | Werkstudent (m/w/d) Bauingenieurwesen Rohbau | Hamburg | 10 Dec | [Open](https://isitremote.com/job/50139863-werkstudent-m-w-d-bauingenieurwesen-rohbau-at-riedel-bau-ag?utm_source=github&utm_medium=list) |
 | [Bosch Group](https://isitremote.com/company/bosch-group?utm_source=github&utm_medium=list) | Praktikum - Projekt- & Prozessmanagement | Bamberg, BY, Germany | 10 Dec | [Open](https://isitremote.com/job/50174943-praktikum-projekt-and-prozessmanagement-at-bosch-group?utm_source=github&utm_medium=list) |
-| [Green Planet Solutions GmbH & Co. KG](https://isitremote.com/company/green-planet-solutions-gmbh-co-kg?utm_source=github&utm_medium=list) | Werkstudent:in Projektmanagement Photovoltaik und Wärmepumpen für Privatkund:innen | Hamburg | 10 Dec | [Open](https://isitremote.com/job/50452760-werkstudent-in-projektmanagement-photovoltaik-und-warmepumpen-fur-priv?utm_source=github&utm_medium=list) |
 
 ---
 
